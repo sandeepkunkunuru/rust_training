@@ -1,0 +1,8 @@
+[package]
+name = "lifetimes_deep_dive"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+description.workspace = true
+
+[dependencies]

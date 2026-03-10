@@ -1,0 +1,12 @@
+[workspace]
+resolver = "3"
+members = [
+    "week1/ownership_and_borrowing",
+    "week1/lifetimes_deep_dive", "week2/async_and_concurrency", "week3/metaprogramming_and_macros",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+authors = ["Madhulatha-Sandeep"]
+description = "Advanced Rust Training and Systems Programming Exercises"

@@ -1,0 +1,9 @@
+[package]
+name = "async_and_concurrency"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+description.workspace = true
+
+[dependencies]
+tokio = { version = "1.43.0", features = ["full"] }
